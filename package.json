@@ -25,14 +25,14 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "gifenc": "1.0.3",
     "globals": "17.14.0",
     "jpeg-js": "0.4.4",
     "mp4-muxer": "5.2.2",
     "onnxruntime-web": "1.31.1",
     "pngjs": "7.0.0",
-    "puppeteer": "25.16.0",
+    "puppeteer": "25.19.0",
     "tesseract.js": "7.0.0"
   }
 }
